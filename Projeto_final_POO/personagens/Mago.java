@@ -12,7 +12,7 @@ public class Mago extends Personagem {
 
         @Override
         public double calcularPoderCombate(){
-            return ((this.atributos.getInteligencia() + this.atributos.getDestreza())/2f )*1.9;
+            return ((this.atributos.getInteligencia() + this.atributos.getDestreza())/2f )*2.0;
         }
     
 }
